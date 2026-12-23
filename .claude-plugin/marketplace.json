@@ -1,0 +1,12 @@
+{
+  "name": "guia-poe2",
+  "description": "Guía en español para empezar en Path of Exile 2",
+  "owner": { "name": "guia-poe2" },
+  "plugins": [
+    {
+      "name": "guia-poe2",
+      "source": "./plugins/guia-poe2",
+      "description": "Claude te guía desde cero en Path of Exile 2: clase, campaña, equipo, precios, mapas y crafteo"
+    }
+  ]
+}

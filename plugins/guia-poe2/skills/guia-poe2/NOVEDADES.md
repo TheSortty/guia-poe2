@@ -1,0 +1,7 @@
+# Novedades
+
+## Versión 1.0.0, 22/12/2026
+- Primera versión, para PoE 2 1.0 (liga Conquerors of Wraeclast).
+- Campaña, personaje, comercio, mapas, crafteo, glosario y un ejemplo real de build.
+- `scripts/precios.py`: precios en vivo de poe.ninja.
+- **Sin confirmar:** si las elecciones de la campaña se pueden cambiar, si el árbol del Atlas se puede deshacer, de dónde salen las gemas uncut 19-20, y las probabilidades del Vaal Orb.
