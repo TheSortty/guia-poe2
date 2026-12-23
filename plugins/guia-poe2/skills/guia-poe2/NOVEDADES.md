@@ -1,5 +1,11 @@
 # Novedades
 
+## Versión 1.1.0, 23/12/2026
+- Nuevo `ascendencias.md`: las 27 ascendencias comparadas, cuáles dan más libertad, cuáles ayudan a un compañero y qué habilidades están fuertes.
+- Spiral Volley, una habilidad de arco poco jugada que usa el mismo motor que Eviscerate.
+- Cómo buscar builds nuevas en poe.ninja.
+- Crafteo: cómo decidir paso a paso, qué hacer con cada tipo de ítem y más omens.
+
 ## Versión 1.0.0, 22/12/2026
 - Primera versión, para PoE 2 1.0 (liga Conquerors of Wraeclast).
 - Campaña, personaje, comercio, mapas, crafteo, glosario y un ejemplo real de build.

@@ -1,6 +1,6 @@
 # Crafteo, de fácil a difícil
 
-Índice: [Empezar](#lo-único-que-hace-falta-al-principio) · [Orbes](#orbes) · [Esencias](#esencias) · [Omens](#omens) · [Huesos](#huesos-abisales-desecración) · [Forgemarks](#forgemarks-y-bloodmarks) · [Sockets y runas](#sockets-y-runas) · [Vaal](#vaal-orb) · [¿Sirve para craftear?](#este-ítem-sirve-para-craftear)
+Índice: [Empezar](#lo-único-que-hace-falta-al-principio) · [Orbes](#orbes) · [Esencias](#esencias) · [Omens](#omens) · [Huesos](#huesos-abisales-desecración) · [Forgemarks](#forgemarks-y-bloodmarks) · [Sockets y runas](#sockets-y-runas) · [Vaal](#vaal-orb) · [Decidir como alguien con experiencia](#decidir-como-alguien-con-experiencia) · [¿Sirve para craftear?](#este-ítem-sirve-para-craftear)
 
 ## Lo único que hace falta al principio
 
@@ -31,7 +31,7 @@ En la campaña, craftear es **mejorar lo que ya usás**:
 
 **Nivel de un mod:** cada mod tiene versiones de peor a mejor, y cada versión pide un nivel. Se ve con `Alt` sobre el ítem.
 
-**Greater y Perfect:** hacen lo mismo, pero solo ponen mods de nivel alto. Greater Regal, Exalted y Chaos: nivel 35 o más; Perfect: 50 o más. Se usan en piezas de item level alto. Fuente: [poe2db](https://poe2db.tw/us/Greater_Exalted_Orb).
+**Greater y Perfect:** hacen lo mismo, pero solo ponen mods de nivel alto. Greater Regal, Exalted y Chaos: nivel 35 o más; Perfect: 50 o más. Greater Transmutation pide 44 y Perfect Augmentation, 70. Se usan en piezas de item level alto. Fuente: [poe2db](https://poe2db.tw/us/Greater_Exalted_Orb).
 
 **Lugares libres:** hasta 3 prefijos y 3 sufijos. Si los 3 sufijos están llenos, un Exalted va a poner sí o sí un prefijo. Saber eso es la mitad del crafteo.
 
@@ -51,6 +51,9 @@ Se activan en el inventario y cambian cómo funciona **el próximo** orbe. Mucho
 - Annulment y Erasure: el próximo Annulment o Chaos saca de ese lado.
 - Whittling: el próximo Chaos saca el mod de nivel más bajo.
 - Greater Exaltation: el próximo Exalted agrega dos.
+- Homogenising (Exaltation o Coronation): el próximo Exalted o Regal agrega un mod del mismo tipo que uno que ya tiene.
+- Catalysing Exaltation: el próximo Exalted gasta la calidad del catalizador para subir la chance de ese tipo de mod.
+- Crystallisation: la próxima Perfect Essence saca de ese lado. Así elegís qué perdés.
 - Necromancy: el próximo hueso va a ese lado. Abyssal Echoes: deja volver a tirar las opciones una vez.
 
 Fuente: [poe2db](https://poe2db.tw/us/Omen).
@@ -90,6 +93,24 @@ Nuevos en 1.0. Se ponen **en lugar de un mod que vos elegís** y, al reforjar en
 ## Vaal Orb
 
 Corrompe: puede mejorar, no hacer nada o arruinar, y después **no se toca más**. Nunca en una pieza que estés usando y no puedas reemplazar.
+
+## Decidir como alguien con experiencia
+
+1. **¿Cuánto cuesta ya hecho?** Buscalo en el trade con compra al instante. Si craftear sale parecido, comprá: el crafteo puede fallar.
+2. **¿Qué lado está libre?** Contá prefijos y sufijos (mantené `Alt`). Si lo que buscás va en el lado lleno, ese orbe no te sirve.
+3. **¿Qué mod quiero y entra en esta base?** Mirá el item level y la lista de mods. Si no puede salir, no gastes.
+4. **Primero lo seguro, después el azar:** esencia para el mod clave, hueso para elegir uno de tres, y Exalted al final para rellenar.
+5. **Poné un límite antes de empezar** ("hasta 5 exalted") y respetalo. Lo gastado no se recupera insistiendo.
+6. **La calidad y las runas al final**, cuando la pieza ya quedó.
+7. **¿El material vale más que la mejora?** Muchos omens, huesos y forgemarks convienen vendidos.
+
+| Tengo | Hago |
+|---|---|
+| Azul con 2 mods muy buenos | Regal, y después Exalted en lo libre |
+| Azul con 1 mod bueno | Esencia del mod que falta |
+| Amarillo bueno con lugares libres | Hueso con un lugar libre, y Exalted en el resto |
+| Amarillo con un solo mod malo | Forgemark en ese mod, o Omen of Whittling y Chaos si es el de nivel más bajo |
+| Todo bueno, pero con números bajos | Divine, solo si la pieza vale más que el Divine |
 
 ## ¿Este ítem sirve para craftear?
 

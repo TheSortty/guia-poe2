@@ -12,7 +12,7 @@
 
 Hay 10: Warrior, Duelist, Mercenary, Ranger, Huntress, Shadow, Monk, Sorceress, Witch, Druid. La clase define dónde empezás en el árbol y qué **ascendencias** podés elegir (la especialización que se abre en el Acto 2; en la tabla va entre paréntesis). No te encierra: cualquiera puede usar cualquier arma o gema si cumple los atributos.
 
-Preguntale **cómo le gusta jugar**, no qué clase quiere:
+Preguntale **cómo le gusta jugar**, no qué clase quiere (el detalle de cada ascendencia está en `ascendencias.md`):
 
 | Le gusta… | Opción | Nota |
 |---|---|---|
