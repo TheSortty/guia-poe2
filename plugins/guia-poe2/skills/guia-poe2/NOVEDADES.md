@@ -1,5 +1,8 @@
 # Novedades
 
+## Versión 1.1.1, 26/12/2026
+- Regla nueva: verificar el ítem antes de comprarlo para craftear (mods Crafted o Desecrated, Corrupted, lugar libre).
+
 ## Versión 1.1.0, 23/12/2026
 - Nuevo `ascendencias.md`: las 27 ascendencias comparadas, cuáles dan más libertad, cuáles ayudan a un compañero y qué habilidades están fuertes.
 - Spiral Volley, una habilidad de arco poco jugada que usa el mismo motor que Eviscerate.

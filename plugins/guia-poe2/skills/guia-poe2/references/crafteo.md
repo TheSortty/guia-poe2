@@ -14,6 +14,17 @@ En la campaña, craftear es **mejorar lo que ya usás**:
 
 **Craftear sale más caro que comprar** la mayoría de las veces. Antes de gastar, mirá en el trade cuánto cuesta algo parecido ya hecho. Craftear conviene para completar una pieza que ya es buena.
 
+## Antes de gastar: mirá el ítem
+
+Con `Alt` sobre **ese** ítem (no sobre uno parecido), antes de comprarlo o de tirarle nada:
+
+- ¿Ya tiene un mod que diga **Crafted**? Entonces no acepta otra esencia ni Alloy, salvo que el ítem diga que puede tener uno más.
+- ¿Ya tiene un mod **Desecrated**? Entonces no acepta otro hueso.
+- ¿Dice **Corrupted**? No se le puede cambiar nada.
+- ¿El lado que necesitás (prefijo o sufijo) tiene lugar?
+
+La vista del trade y muchas listas no muestran esas marcas a simple vista. Si no lo verificaste, no lo compres para craftear.
+
 ## Orbes
 
 | Orbe | Qué hace |

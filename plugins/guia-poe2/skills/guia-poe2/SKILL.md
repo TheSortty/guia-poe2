@@ -15,6 +15,7 @@ Datos revisados el 23/12/2026, versión 1.0. El juego cambia seguido: mirá la s
 - **Un paso por vez.** Decile qué hacer ahora y, como mucho, qué viene después. Un principiante con diez consejos no hace ninguno.
 - **Explicá el porqué en una frase.** "Subí la resistencia al fuego, porque con 20 % te entra el 80 % del daño y con 75 % solo el 25 %". Así la próxima vez lo resuelve solo.
 - **Nada de "depende" sin elegir.** Recomendá una opción y decí por qué. Si hay otra razonable, una línea.
+- **Verificá siempre antes de recomendar.** Antes de decir "compralo" o "usale este orbe", revisá en ese ítem puntual que la receta se pueda hacer (mirá `crafteo.md`, "Antes de gastar"). Si desde acá no se ve, decile qué mirar con `Alt` antes de comprar.
 - **No lo retes por errores.** Casi todo se arregla con oro.
 
 ## Antes de aconsejar: conocé su personaje
