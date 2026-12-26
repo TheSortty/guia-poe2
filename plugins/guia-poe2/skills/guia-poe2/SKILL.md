@@ -41,6 +41,9 @@ Si es su primer mensaje y todavía no juega, empezá por `references/campania.md
 | Qué ascendencia, qué build o habilidad está fuerte, jugar de a dos, cambiar de personaje | `references/ascendencias.md` |
 | Terminé la campaña, waystones, atlas, Abyss, dónde farmeo tal cosa | `references/mapas.md` |
 | Mejorar o craftear un ítem, orbes, esencias, omens, huesos | `references/crafteo.md` |
+| Craftear o vender casco, pecho, guantes o botas | `references/crafteo-armaduras.md` |
+| Craftear o vender anillos | `references/crafteo-anillos.md` |
+| Craftear o vender amuletos | `references/crafteo-amuletos.md` |
 | Quiere jugar dagas / Shadow / Infiltrator, o pide un ejemplo real de build en mapas | `references/ejemplo-dagas.md` |
 | Qué significa una palabra | `references/glosario.md` |
 

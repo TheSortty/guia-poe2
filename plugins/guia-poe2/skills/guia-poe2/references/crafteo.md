@@ -25,6 +25,15 @@ Con `Alt` sobre **ese** ítem (no sobre uno parecido), antes de comprarlo o de t
 
 La vista del trade y muchas listas no muestran esas marcas a simple vista. Si no lo verificaste, no lo compres para craftear.
 
+## Recetas por ítem
+
+Qué mods paga la gente, qué item level hace falta y cómo armarlo:
+
+- Casco, pecho, guantes y botas: `crafteo-armaduras.md`.
+- Anillos: `crafteo-anillos.md`.
+- Amuletos: `crafteo-amuletos.md`.
+- Armas: todavía no.
+
 ## Orbes
 
 | Orbe | Qué hace |
@@ -58,11 +67,10 @@ Se activan en el inventario y cambian cómo funciona **el próximo** orbe. Mucho
 
 - **Sinistral = prefijos. Dextral = sufijos.** Vale para todos los pares.
 - Los nombres completos son "Omen of Sinistral Exaltation", "Omen of Whittling", etc.; acá va la palabra clave.
-- Exaltation: el próximo Exalted va a ese lado. Coronation: lo mismo con Regal.
+- Exaltation: el próximo Exalted va a ese lado.
 - Annulment y Erasure: el próximo Annulment o Chaos saca de ese lado.
 - Whittling: el próximo Chaos saca el mod de nivel más bajo.
 - Greater Exaltation: el próximo Exalted agrega dos.
-- Homogenising (Exaltation o Coronation): el próximo Exalted o Regal agrega un mod del mismo tipo que uno que ya tiene.
 - Catalysing Exaltation: el próximo Exalted gasta la calidad del catalizador para subir la chance de ese tipo de mod.
 - Crystallisation: la próxima Perfect Essence saca de ese lado. Así elegís qué perdés.
 - Necromancy: el próximo hueso va a ese lado. Abyssal Echoes: deja volver a tirar las opciones una vez.
@@ -70,7 +78,8 @@ Se activan en el inventario y cambian cómo funciona **el próximo** orbe. Mucho
 - Sovereign, Liege y Blackblooded: el próximo hueso en un arma o en joyería pone sí o sí un mod de Ulaman, Amanamu o Kurgal.
 - **Putrefaction, cuidado:** el próximo hueso cambia todos los mods por mods ocultos y corrompe el ítem. No es para principiantes.
 - Sanctification: el próximo Divine en un amarillo lo "santifica". Es una apuesta: puede subir o bajar los números.
-- Blessed: el próximo Divine cambia solo el implicit. Corruption: el próximo Vaal Orb siempre cambia algo, pero puede arruinarlo.
+- Blessed: el próximo Divine cambia solo el implicit.
+- **Ya no se consiguen**, aunque algunas páginas los sigan listando: Greater Annulment, Coronation, Alchemy, Homogenising y Corruption. El Recombinator está deshabilitado.
 - Chance: el próximo Orb of Chance no destruye el ítem. Ancients: lo vuelve un único de ese tipo.
 - Ojo con el precio: Whittling y los Annulment de un lado valían unos 4 divine o más el 26/12/2026. Casi siempre conviene venderlos.
 

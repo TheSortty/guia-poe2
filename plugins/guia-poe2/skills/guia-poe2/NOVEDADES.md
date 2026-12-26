@@ -1,5 +1,9 @@
 # Novedades
 
+## Versión 1.3.0, 26/12/2026
+- Recetas para craftear armaduras, anillos y amuletos.
+- Corregido: se sacaron omens que ya no se consiguen (Coronation, Homogenising, Corruption).
+
 ## Versión 1.2.0, 26/12/2026
 - Parche 1.0.1, cotización nueva, más omens, huesos y forgemarks.
 
