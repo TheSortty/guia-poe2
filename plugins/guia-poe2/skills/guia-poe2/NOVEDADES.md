@@ -1,5 +1,9 @@
 # Novedades
 
+## Versión 1.4.0, 26/12/2026
+- Personaje que recién empieza: qué revisar antes de recomendar gemas o nodos.
+- Atributos: cuánto pide cada support, cómo crece el pedido de las gemas y cómo cambiar un nodo ya elegido.
+
 ## Versión 1.3.0, 26/12/2026
 - Recetas para craftear armaduras, anillos y amuletos.
 - Corregido: se sacaron omens que ya no se consiguen (Coronation, Homogenising, Corruption).

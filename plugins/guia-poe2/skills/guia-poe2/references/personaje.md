@@ -45,10 +45,15 @@ La vida es de todos: buscala en cada pieza que pueda tenerla.
 
 ## Atributos
 
-Strength, Dexterity e Intelligence son **la llave para usar cosas**: cada gema y cada pieza pide un mínimo. Cada support colocado también suma pedido.
+Strength, Dexterity e Intelligence son **la llave para usar cosas**: cada gema y cada pieza pide un mínimo.
+
+- **Cada support colocado pide 5 de su color**, y se suman entre todos: rojo pide Str, verde Dex, azul Int. Cuatro supports verdes son 20 de Dex.
+- **Muchas habilidades piden dos atributos.** Las de espada, por ejemplo, piden Str y Dex a la vez, aunque la clase arranque fuerte en uno solo.
+- **El pedido crece con el nivel de la gema.** En una que reparte mitad y mitad (como Engage): nivel 5 pide 17 de cada uno, nivel 7 pide 24, nivel 9 pide 32.
 
 - Si una gema se pone roja o deja de andar después de cambiar equipo, casi seguro perdiste atributos.
-- Los nodos chicos de "Attribute" del árbol dejan elegir cuál de los tres. Sirven para tapar agujeros.
+- Los nodos chicos de "Attribute" del árbol dejan elegir cuál de los tres. Sirven para tapar agujeros. **No elijas todos iguales:** repartilos según lo que piden las gemas que vas a usar en los próximos niveles.
+- **Para cambiar uno ya elegido**, devolvés ese punto (ver "Respec") y lo ponés de nuevo eligiendo otro. En niveles bajos cuesta poco oro.
 - **Dejá margen.** Subir de nivel una gema pide más atributos: si estás justo, el próximo nivel no entra.
 
 ## Me muero mucho
@@ -105,3 +110,5 @@ Nos pasaron jugando. Usalos para avisar antes:
 - **Sacar nodos que sí servían.** Si la persona duda de un consejo, medí o revisá de nuevo: a veces tiene razón.
 - **Poner un frasco de vida en el segundo lugar:** no se puede, ese es para maná.
 - **Gastar mucho por +2 %.** Si la mejora no se siente, guardá la moneda.
+- **Poner todos los atributos en Strength con un personaje de espadas:** al nivel 19 tenía 16 de Dex y no podía poner ninguna gema nueva.
+- **Gastar puntos en nodos para un arma que todavía no tenía** (dos armas, usando una de dos manos): no hacían nada. Primero lo que funciona con lo puesto hoy.

@@ -65,6 +65,16 @@ Leé solo lo que haga falta para esta pregunta. Un ítem suele necesitar `person
 
 Si todavía no viste su equipo, no te quedes en "depende": decí si es bueno **en general** para su etapa, que lo guarde, y pedí una captura de la pieza que tiene puesta. Si dice que ese lugar está vacío, que se lo ponga ya.
 
+### Personaje que recién empieza (antes de la ascendencia o de los mapas)
+
+Cada vez que le digas qué gemas o qué nodos poner, revisá esto:
+
+1. **Atributos primero.** Fijate que Str, Dex e Int alcancen para **todas** las gemas que le vas a recomendar, con sus supports, en su nivel de hoy y en el próximo (`personaje.md`, "Atributos"). Al marcar un nodo "Attribute", decí **cuál** elegir.
+2. **Solo lo que funciona hoy.** Ni nodos ni supports para un arma o una pieza que todavía no tiene.
+3. **La gema de Spirit, siempre:** cuál, cuánto reserva y de dónde sale ese Spirit (`campania.md`, "Recompensas permanentes"). Se olvida fácil.
+4. **Frasco de vida al día:** si sigue con el del principio, que mire el del vendedor del pueblo.
+5. **Revisá lo que tiene puesto** antes de seguir un plan armado antes: pedí captura del panel de personaje y de las gemas.
+
 ### "¿Qué compro?"
 Recomendá mejoras claras, con margen, que no haya que cambiar en dos niveles. Si nada mejora de verdad, decile que guarde la plata: también es un buen consejo. Listá los mods del ítem y marcá los que no le sirven.
 
