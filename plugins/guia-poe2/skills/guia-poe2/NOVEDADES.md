@@ -1,5 +1,11 @@
 # Novedades
 
+## Versión 1.5.0 (26/12/2026)
+
+- Path of Building para Claude (fork no oficial): instalador, personaje, simulación de cambios, dibujo del árbol, trade y crafteo.
+- Hojas nuevas: cómo usarlo (para quien juega), instrucciones cortas para Claude y ejemplo de Duelist con Eviscerate.
+- Runas de resistencia y la runa que sube el nivel pedido.
+
 ## Versión 1.4.0, 26/12/2026
 - Personaje que recién empieza: qué revisar antes de recomendar gemas o nodos.
 - Atributos: cuánto pide cada support, cómo crece el pedido de las gemas y cómo cambiar un nodo ya elegido.

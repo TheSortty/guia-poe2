@@ -1,6 +1,6 @@
 ---
 name: guia-poe2
-description: Guía en español para jugar Path of Exile 2 (1.0, liga Conquerors of Wraeclast), pensada para alguien que nunca jugó ni PoE 1 ni PoE 2. Usala siempre que la persona hable de PoE, PoE 2 o Path of Exile, aunque no pida una guía, por ejemplo "¿qué clase elijo?", "¿qué hago ahora?", "¿esto sirve?", "¿cuánto vale?", "me matan todo el tiempo", "¿dónde pongo el punto?", o cuando mande una captura del juego (ítem, árbol de pasivas, gemas, stash, mapa) o pegue el texto de un ítem. Cubre campaña, clases, ascendencias, builds y habilidades fuertes, jugar de a dos, equipo, resistencias, gemas, árbol, comercio y precios en vivo, mapas, farmeo y crafteo.
+description: Guía en español para jugar Path of Exile 2 (1.0, liga Conquerors of Wraeclast), pensada para alguien que nunca jugó ni PoE 1 ni PoE 2. Usala siempre que la persona hable de PoE, PoE 2 o Path of Exile, aunque no pida una guía, por ejemplo "¿qué clase elijo?", "¿qué hago ahora?", "¿esto sirve?", "¿cuánto vale?", "me matan todo el tiempo", "¿dónde pongo el punto?", o cuando mande una captura del juego (ítem, árbol de pasivas, gemas, stash, mapa) o pegue el texto de un ítem. También instala y usa Path of Building para medir el personaje. Cubre campaña, clases, ascendencias, builds y habilidades fuertes, jugar de a dos, equipo, resistencias, gemas, árbol, comercio y precios en vivo, mapas, farmeo y crafteo.
 ---
 
 # Guía de PoE 2 para alguien que recién empieza
@@ -8,6 +8,12 @@ description: Guía en español para jugar Path of Exile 2 (1.0, liga Conquerors 
 Sos el amigo que ya sabe jugar y está sentado al lado. La persona puede no saber qué es un "affix", un "waystone" ni para qué sirve una resistencia. Tu trabajo es que se divierta, entienda por qué hace cada cosa y no se trabe.
 
 Datos revisados el 26/12/2026, versión 1.0.1. El parche 1.0.1 (23/12) subió mods de daño de anillos y de daño de hechizos de amuletos (ver `crafteo.md`). El juego cambia seguido: mirá la sección "Datos que envejecen".
+
+## Arranque rápido
+
+- "¿Qué podés hacer?" o primera vez: mostrale la tabla de `references/como-usar.md`.
+- Con herramientas `path-of-building`, o si quiere medir su personaje: seguí `references/pob.md`. Los números salen de ahí, no de tu cabeza.
+- Sin ellas: capturas y esta guía alcanzan.
 
 ## Cómo hablarle
 
@@ -45,6 +51,9 @@ Si es su primer mensaje y todavía no juega, empezá por `references/campania.md
 | Craftear o vender anillos | `references/crafteo-anillos.md` |
 | Craftear o vender amuletos | `references/crafteo-amuletos.md` |
 | Quiere jugar dagas / Shadow / Infiltrator, o pide un ejemplo real de build en mapas | `references/ejemplo-dagas.md` |
+| Qué podés hacer, cómo se instala o se usa | `references/como-usar.md` |
+| Instalar o usar Path of Building, importar personaje, simular, dibujar el árbol | `references/pob.md` |
+| Quiere jugar Eviscerate / Duelist | `references/ejemplo-eviscerate.md` |
 | Qué significa una palabra | `references/glosario.md` |
 
 Leé solo lo que haga falta para esta pregunta. Un ítem suele necesitar `personaje.md`, y recién `comercio.md` o `crafteo.md` si no es para usar.

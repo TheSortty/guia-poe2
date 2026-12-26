@@ -121,6 +121,9 @@ Nuevos en 1.0. Se ponen **en lugar de un mod que vos elegís** y, al reforjar en
 - **Artificer's Orb** agrega un socket. Máximo: pecho y armas a dos manos 2; casco, guantes, botas, escudo y armas a una mano 1. Joyería y cinturones no llevan.
 - Las **runas** cambian según dónde las pongas: la misma da resistencia en armadura y daño en un arma. Leé el texto antes.
 - Poné runas buenas solo en piezas que vayas a usar un tiempo.
+- En armadura, a nivel 15: **Desert / Glacial / Storm Rune** dan 14 % de fuego / frío / rayo, 20 de vida y 20 de maná. Las **Lesser**, 10 %, desde cualquier nivel.
+- **Rune of the Prism** (pecho, nivel 15): +20 % a las tres resistencias pero -10 % al máximo. Sirve con resistencias muy bajas; con resistencias en positivo, no.
+- **Una runa puede subir el nivel que pide el ítem** (la de +110 de aturdimiento pide nivel 30). Poné otra encima y vuelve a bajar; la vieja se pierde.
 
 ## Vaal Orb
 

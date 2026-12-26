@@ -11,6 +11,10 @@ Un plugin para que Claude te guíe en Path of Exile 2 aunque nunca hayas jugado,
 
 En Claude Code: `/plugin marketplace add` con el link, después `/plugin install guia-poe2@guia-poe2`, y activá la actualización automática en `/plugin` > Marketplaces.
 
+## Path of Building para Claude
+
+Opcional, en Windows: un fork no oficial de Path of Building para que Claude mida tu personaje. [Cómo se usa](plugins/guia-poe2/skills/guia-poe2/references/como-usar.md) · [Qué trae](plugins/guia-poe2/skills/guia-poe2/scripts/pob/LEEME.md)
+
 ## Qué cambió
 
 Está en [NOVEDADES.md](plugins/guia-poe2/skills/guia-poe2/NOVEDADES.md).
