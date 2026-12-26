@@ -3,9 +3,9 @@
 ## Instalar
 Si no tenés herramientas `path-of-building`: pedí permiso ("baja unos 60 MB del repositorio oficial de Path of Building"), corré `python "${CLAUDE_SKILL_DIR}/scripts/pob/instalar.py"` y pedile que reinicie Claude. Sin Python: que lo instale.
 
-## Cargar
-- **Por defecto:** `load_build` con el código de Export de su Path of Building.
-- **Solo si lo elige**, después de decirle el riesgo (`como-usar.md`, camino B): `poe_login` > `poe_characters` > `import_character`.
+## Obligatorio: cuenta conectada
+Antes de buscar, tasar o aconsejar sobre su personaje: `poe_characters`. Si falla, `poe_login`, esperá a que acepte en el navegador e `import_character`.
+**Sin cuenta conectada no busques ítems, no des precios de equipo ni opines de su personaje:** pedile que la conecte. No lo reemplaces con capturas ni de memoria.
 
 ## Pedido > herramienta
 | Pedido | Herramienta |
@@ -14,14 +14,14 @@ Si no tenés herramientas `path-of-building`: pedí permiso ("baja unos 60 MB de
 | ¿Este ítem sirve? | `compare_item`, `equip_item` |
 | Cambiar gema o condiciones | `set_main_skill`, `set_config` |
 | Qué nodo | `find_nodes` > `preview_tree` > `tree_picture` (entregá el archivo) |
-| Precio de un ítem (B) | `price_check` |
-| Buscar mejoras (B) | `trade_search` |
+| Precio de un ítem | `price_check` |
+| Buscar mejoras | `trade_search` |
 | Orbes, runas, omens | `currency_rates` o `scripts/precios.py` |
 | Qué puede salir al craftear | `mod_pool`, `make_item` |
 | Qué no calcula PoB | `coverage` |
 
 ## Siempre
-1. Antes de opinar: personaje actualizado (reimportar o código nuevo).
+1. Antes de opinar: `import_character`, siempre.
 2. Precios: solo compra instantánea (`status: securable`).
 3. De cada ítem: mods, cuáles no sirven, cambio de armadura/evasión/ES, Str/Dex/Int y si sirve para craftear.
 4. Con gemas: incluir las de Spirit, cuánto reservan y de dónde sale.
@@ -31,7 +31,6 @@ Si no tenés herramientas `path-of-building`: pedí permiso ("baja unos 60 MB de
 
 ## Trampas conocidas
 - `trade_search` filtra por nivel y atributos del build: en carcajes devuelve 0 (usá `price_check` o pasá el link), en joyas hace falta `any_req: true`.
-- Sin login no andan `price_check` ni `trade_search`: usá `scripts/precios.py` y filtros a mano en el trade.
 - La importación directa apaga las recompensas permanentes de campaña por debajo del nivel 65: las resistencias pueden verse 10 % más bajas que en el juego.
 - El segundo set de armas suma solo mientras está activo.
 - Impale: sin `set_config` con `impaleSource` e `impaleUptime`, el daño sale muy bajo.

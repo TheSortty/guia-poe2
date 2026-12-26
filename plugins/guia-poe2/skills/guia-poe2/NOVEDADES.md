@@ -1,5 +1,10 @@
 # Novedades
 
+## Versión 1.5.1 (26/12/2026)
+
+- Conectar la cuenta es obligatorio: sin eso no se buscan ítems ni precios.
+- Se quita instalar.bat, que hacía saltar avisos de Windows: instala Claude.
+
 ## Versión 1.5.0 (26/12/2026)
 
 - Path of Building para Claude (fork no oficial): instalador, personaje, simulación de cambios, dibujo del árbol, trade y crafteo.

@@ -1,6 +1,6 @@
 # Path of Building (PoE 2) para Claude: fork no oficial
 
-Para instalar: python instalar.py (o doble clic en `instalar.bat`). Cómo se usa: `../../references/como-usar.md`.
+Para instalar: python instalar.py. Cómo se usa: `../../references/como-usar.md`.
 
 - Basado en [Path of Building Community para PoE 2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) v0.26.0, licencia MIT (LICENCIA-PathOfBuilding.md). Sin relación con su equipo ni con Grinding Gear Games.
 - instalar.py baja los archivos del repositorio oficial, comprueba cada uno contra su hash y aplica `cambios.json`.
