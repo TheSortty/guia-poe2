@@ -1,5 +1,8 @@
 # Novedades
 
+## Versión 1.2.0, 26/12/2026
+- Parche 1.0.1, cotización nueva, más omens, huesos y forgemarks.
+
 ## Versión 1.1.1, 26/12/2026
 - Regla nueva: verificar el ítem antes de comprarlo para craftear (mods Crafted o Desecrated, Corrupted, lugar libre).
 

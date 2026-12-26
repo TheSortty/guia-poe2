@@ -6,8 +6,8 @@ No hay una "plata" única. El oro es para servicios (respec, tropas, tarifas) y 
 
 De menos a más valor: **Exalted Orb → Chaos Orb → Divine Orb**.
 
-- Como referencia, el 22/12/2026 un divine valía unos 306 exalted o 28 chaos, y un chaos unos 11 exalted. **Cambia todos los días:** corré `scripts/precios.py`.
-- **Trampa típica:** creer que chaos y exalted valen parecido. "3 chaos" contra "6 exalted" no es la mitad: es unas 5 veces más caro. Pasá todo a exalted antes de comparar.
+- Como referencia, el 26/12/2026 un divine valía unos 354 exalted o 25 chaos, y un chaos unos 14 exalted. **Cambia todos los días:** corré `scripts/precios.py`.
+- **Trampa típica:** creer que chaos y exalted valen parecido. "3 chaos" contra "6 exalted" no es la mitad: es unas 7 veces más caro. Pasá todo a exalted antes de comparar.
 - Un **Divine** no se usa para craftear al principio: se guarda o se cambia.
 
 ## Comprar
@@ -39,7 +39,7 @@ Para poner precio a un ítem tuyo:
 - Botas con 30 % o más de Movement Speed y vida.
 - Armas con mucho daño físico o "+ to Level of all … Skills".
 - **Bases blancas de item level alto** (75 o más, y sobre todo 82): se compran para craftear.
-- Omens, huesos Preserved o Ancient, forgemarks, esencias Greater y Perfect. Pasalos siempre por el script.
+- Omens, huesos Preserved o Ancient, forgemarks, esencias Greater y Perfect. Pasalos siempre por el script. Algunos valen muchísimo: el 26/12/2026, Omen of Light y Omen of Chance rondaban los 10 divine o más.
 
 ## Vender
 

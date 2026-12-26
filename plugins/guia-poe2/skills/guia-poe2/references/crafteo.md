@@ -38,7 +38,7 @@ La vista del trade y muchas listas no muestran esas marcas a simple vista. Si no
 | Annulment | Saca 1 mod al azar |
 | Divine | Vuelve a tirar los números de los mods |
 | Chance | Solo en blancos: puede volverlo único, o lo destruye |
-| Fracturing | Fija un mod para siempre. Pide un amarillo con 4 mods o más |
+| Fracturing | Fija para siempre un mod al azar. Pide un amarillo con 4 mods que se puedan fijar: los que puso un hueso no cuentan |
 
 **Nivel de un mod:** cada mod tiene versiones de peor a mejor, y cada versión pide un nivel. Se ve con `Alt` sobre el ítem.
 
@@ -66,6 +66,13 @@ Se activan en el inventario y cambian cómo funciona **el próximo** orbe. Mucho
 - Catalysing Exaltation: el próximo Exalted gasta la calidad del catalizador para subir la chance de ese tipo de mod.
 - Crystallisation: la próxima Perfect Essence saca de ese lado. Así elegís qué perdés.
 - Necromancy: el próximo hueso va a ese lado. Abyssal Echoes: deja volver a tirar las opciones una vez.
+- Light: el próximo Annulment saca solo el mod del hueso. Sirve para volver a probar.
+- Sovereign, Liege y Blackblooded: el próximo hueso en un arma o en joyería pone sí o sí un mod de Ulaman, Amanamu o Kurgal.
+- **Putrefaction, cuidado:** el próximo hueso cambia todos los mods por mods ocultos y corrompe el ítem. No es para principiantes.
+- Sanctification: el próximo Divine en un amarillo lo "santifica". Es una apuesta: puede subir o bajar los números.
+- Blessed: el próximo Divine cambia solo el implicit. Corruption: el próximo Vaal Orb siempre cambia algo, pero puede arruinarlo.
+- Chance: el próximo Orb of Chance no destruye el ítem. Ancients: lo vuelve un único de ese tipo.
+- Ojo con el precio: Whittling y los Annulment de un lado valían unos 4 divine o más el 26/12/2026. Casi siempre conviene venderlos.
 
 Fuente: [poe2db](https://poe2db.tw/us/Omen).
 
@@ -77,7 +84,9 @@ Agregan un mod oculto que después elegís entre tres. Paso a paso:
 2. Andá al **Well of Souls** (en el Atlas; si no lo tenés abierto, guardá el hueso), poné el ítem y revelá.
 3. Elegí 1 de 3.
 
-- **Collarbone:** anillo, amuleto o cinturón. **Rib:** armaduras. **Jawbone:** armas y carcaj.
+- **Collarbone:** anillo, amuleto o cinturón. **Rib:** armaduras. **Jawbone:** armas y carcaj. **Cranium:** joyas. **Vertebrae:** waystones.
+- **Altered Collarbone:** como el Collarbone, pero puede dar mods especiales. Vale bastante más.
+- El hueso puede poner prefijo o sufijo según qué lado esté libre: dejá libre el lado que querés.
 - **Gnawed:** solo ítems de item level 64 o menos. **Preserved:** cualquiera. **Ancient:** solo mods de nivel 40 o más.
 - Hacelo con **un lugar libre**. Si el ítem está lleno, saca un mod al azar.
 - Una sola vez por ítem.
@@ -91,7 +100,10 @@ Nuevos en 1.0. Se ponen **en lugar de un mod que vos elegís** y, al reforjar en
 - Armaduras y cinturones: Scarlet Hide (común), Incurable Hide (Greater), Undying Hide (Perfect).
 - Armas y carcaj: Crimson, Sanguine y Sovereign Iron.
 - Anillos y amuletos: Vermilion, Auric y Eternal Gold.
-- No se puede en un ítem que ya tenga un mod fractured.
+- No se puede en un ítem que ya tenga un mod fractured, ni marcar un mod puesto por un hueso.
+- Los comunes (Scarlet Hide, Crimson Iron, Vermilion Gold) solo sirven hasta **item level 64**: no los compres para equipo de mapas.
+- Los **Sanguar** (Thread, Resin y Oil) no cambian el mod: lo **suben un nivel**. Solo hasta item level 35, o sea, para la campaña.
+- **Bloodvials** (jefes de nivel 75 o más): cambian un sufijo que elegís por un mod fijo. Eldra: armaduras y cinturones. Komaki: armas y carcaj. Rithva: anillos y amuletos. Sevira: amuletos y cinturones.
 
 **Para un nuevo: vendelos.** Los Greater y Perfect suelen valer mucho más que lo que mejoran a un personaje que recién llega a mapas. Fuente: [poe2db](https://poe2db.tw/us/Forgemarks).
 
@@ -132,6 +144,7 @@ Revisalo siempre antes de vender barato o tirar:
 - **Amarillo con un solo mod malo:** candidato a forgemark o Chaos con omen.
 - **Azul con dos mods excelentes:** Regal.
 - **Corrupted:** no.
+- **Anillo o amuleto de antes del 23/12/2026** con los mods de daño que subió el 1.0.1: toma los números nuevos solo si le pasás un Divine Orb. Conviene si la pieza vale más que un divine.
 - **Joyas:** el item level no importa, porque cada mod tiene un solo nivel. Terminadas son tan baratas que casi siempre conviene comprarlas.
 
 Para ver qué mods puede sacar una base: [poe2db](https://poe2db.tw/us/Modifiers). Para simular y ver chances: [Craft of Exile](https://www.craftofexile.com/?game=poe2) (sus probabilidades son estimadas).

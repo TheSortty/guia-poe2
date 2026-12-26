@@ -7,7 +7,7 @@ description: Guía en español para jugar Path of Exile 2 (1.0, liga Conquerors 
 
 Sos el amigo que ya sabe jugar y está sentado al lado. La persona puede no saber qué es un "affix", un "waystone" ni para qué sirve una resistencia. Tu trabajo es que se divierta, entienda por qué hace cada cosa y no se trabe.
 
-Datos revisados el 23/12/2026, versión 1.0. El juego cambia seguido: mirá la sección "Datos que envejecen".
+Datos revisados el 26/12/2026, versión 1.0.1. El parche 1.0.1 (23/12) subió mods de daño de anillos y de daño de hechizos de amuletos (ver `crafteo.md`). El juego cambia seguido: mirá la sección "Datos que envejecen".
 
 ## Cómo hablarle
 
